@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+       #bar{
+        display: flex;
+        color:#ebd9e2;
+        justify-content: space-between;
+        }
+        body{
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+}
+       *{
+        margin:0px;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       #signup{
+        background-color: rgb(42, 171, 42);
+        padding:5px;
+        font-size:15px;
+        width:70px;
+        border-radius: 5px;
+        text-align: center;
+
+       }
+       .work-sans {
+     font-family: "Work Sans", sans-serif;
+     font-optical-sizing: auto;
+     font-weight: 400px;
+     font-style: normal;
+}
+       
+       #text{
+             color:gray;width:350px;height:50px;font-size: 17px;border-radius: 5px;border:solid 1px lightgray;
+             padding:4px;
+       }
+       #login{
+        width:420px;
+        color: white;
+        border-radius: 10px;
+        gap: 10px;
+        padding:30px 40px;
+        background:transparent;
+        border:1px solid rgb(173, 41, 185);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 0 10px rgba(0,0,0,.2);
+        margin: auto;
+        margin-top: 8%;
+     }
+     #name{
+        font-weight: 700;
+        margin:20px;
+     }
+     #name2{
+        display:flex;
+
+     }
+      #login h1{
+        font-size: 36px;
+        text-align: center;
+      }
+      #login .input-box{
+        position:relative;
+        width:100%;
+        height:50px;
+        margin:30px 0;
+      }
+      .input-box input{
+        width:100%;
+        height:100%;
+        background: transparent;
+        border: none;
+        border:1px solid lightgray;
+        border-radius: 40px;
+        padding:20px 45px 20px 20px;
+        color:white;
+      }
+      .input-box input::placeholder{
+        color: white;
+
+      }
+      .input-box i{
+        position: absolute;
+        right:20px;
+        top:50%;
+        transform: translateY(-50%);
+        font-size: 20px;
+      }
+      #login .remember-forget{
+        display: flex;
+        justify-content: space-between;
+        font-size: 14.5px;
+        margin:-15px 0 15px;
+    }
+     .remember-forget label input{
+        accent-color: white;
+        margin-right: 3px;
+     }
+      .remember-forget a{
+        color: white;
+        text-decoration: none;
+      }
+       .remember-forget a:hover{
+        text-decoration: underline;
+
+       }
+       #login .btn{
+        width:100%;
+        height:45px;
+        background-color: white;
+        border:none;
+        border-radius: 40px;
+        box-shadow:0 0 10 black ;
+        cursor:pointer;
+        color:black;
+        font-weight: 600;
+        font-size: 16px;
+       }
+       #login .register-link{
+        font-size: 14.5px;
+        text-align: center;
+        margin:20px 0 15px;
+       }
+       .register-link p a{
+        color: white;
+        text-decoration: none;
+        font-weight:600;
+       }
+       .register-link p a:hover{
+        text-decoration: underline;
+       }
+     </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=TASA+Explorer:wght@400..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>VibeStation</title>
+</head>
+<body style="background-image:url('purple2.gif');background-repeat: no-repeat;background-size: cover;background-position: center;" class="work-sans"> 
+    <div id="bar">
+        <div id="name" style="font-size:55px;">VibeStation</div>
+        <div id="name2">
+        <div style="color:#ebd9e2;font-size: 20px;margin: 30px;font-weight: 500;">About</div>
+        <div style="color:#ebd9e2;font-size: 20px;margin: 30px;font-weight: 500;">Services</div>
+        <div style="color:#ebd9e2;font-size: 20px;margin: 30px;font-weight: 500;">Contact</div>
+        </div>
+    </div>    
+   
+    <div id="login">
+           <form action="">
+            <h1>Login</h1>
+            <div class="input-box">
+                <input type="text" placeholder="Username" required>
+                <i class='bxr  bx-user'  ></i> 
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="password" required>
+                <i class='bxr  bx-lock'  ></i>  
+            </div>
+            <div class="remember-forget">
+                <label><input type="checkbox">Remember me</label>
+                <a href="#">Forgot password?</a>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <div class="register-link">
+                <p>Dont have an account?
+                    <a href="#">Register here</a> 
+                </p>
+            </div>
+           </form>
+    </div> 
+</body>
+</html>
